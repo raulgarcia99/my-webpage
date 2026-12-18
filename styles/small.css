@@ -1,0 +1,115 @@
+/*GENERAL*/
+
+:root{
+    --primary-color: #224870;
+    --secondary-color: #C8D7FF;
+    --accent1-color: #2A4494;
+    --accent2-color: #ABBFE7;
+    --accent3-color: #1C2BF1;
+    --header-font: 400 30px "Fjalla One", sans-serif;
+    --text-font: 400 18px "Lato", serif;
+    --light-font: #ffffff;
+    --dark-font: #000000;
+}
+
+* {
+    font: var(--text-font);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font: var(--header-font)
+}
+
+h1 {
+    font-size: 40px;
+}
+
+
+/*HEADER*/
+
+header {
+    background-color: var(--primary-color);
+    display: block;
+    color: var(--light-font);
+}
+
+.web-title {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    padding: 5px 3px;
+}
+.hamburger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 35px;
+    position: absolute;
+    top: 0.2rem;
+    right: 0.8rem;
+}
+
+.hamburger::before {
+    content: "\2630";
+    color: var(--light-font);
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+    color: var(--light-font);
+}
+
+.navigation {
+    background-color: var(--secondary-color);
+    display: none;
+    color: var(--dark-font);
+}
+
+.navigation.show {
+    display: block;
+}
+
+.navigation ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style-type: none;
+    
+}
+
+.navigation ul li {
+    border-bottom: 2px solid var(--primary-color);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 8px;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    color: var(--primary-color);
+        transition: color 0.2s ease;
+}
+
+.navigation ul li:hover {
+    background-color: var(--accent3-color);
+}
+
+.navigation ul li:hover a {
+    color: var(--secondary-color);
+}
+/*BODY*/
+
+/*FOOTER*/
+footer {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: var(--primary-color);
+    display: block;
+    color: var(--light-font);
+    position: relative;
+}
+
+address {
+    font-size: 15px;
+}

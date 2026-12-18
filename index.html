@@ -3,25 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Raul Garcia | Home</title>
+    <meta name="description" content="I am Raul Garcia and this is my portfolio website, where you can find all what you need to know about me. 
+    Discover what I am capable of and hire me for your projects.">
+    <meta name="author" content="Raul Garcia">
+    <!--<link rel="icon" href="images">-->
+
+    <meta property="og:title" content="Raul Garcia Portfolio">
+    <meta property="og:description" content="I am Raul Garcia and this is my portfolio website, where you can find all what you need to know about me. 
+    Discover what I am capable of and hire me for your projects."">
+    <!-- 
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    -->
+    <meta property="og:type" content="website">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Lato&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="/styles/normalize.css">
+    <link rel="stylesheet" href="/styles/small.css">
+    <link rel="stylesheet" href="/styles/medium.css">
     <link rel="stylesheet" href="/styles/large.css">
 
+    <script src="scripts/header-footer.js" defer></script>
 </head>
 <body>
     <header>
-        
+        <span class="web-title">RG</span>
+        <!--<img src="images/" alt="">-->
+        <button id="hamButton" class="hamburger" aria-label="More options"></button>
+        <nav id="navBar" class="navigation">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about-me.html">About Me</a></li>
+                <li><a href="./work.html">Work</a></li>
+                <li><a href="./portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
-        <h1>Raul Alejandro Garcia Samayoa</h1>
+        <h1>Home</h1>
+        <h2>Raul A. Garcia</h2>
         <p>I am an enthusiastic young man that loves programming. I am a web designer and I am studying to be a software developer.</p>
     </main>
     <footer>
-
+        <address>
+            Raul A. Garcia <br>
+            La Vega 1, Calle principal, Casa 5 <br>
+            San Jose Villanueva, La Libertad, El Salvador <br>
+            raalgasa777@gmail.com <br>
+            (+503) 6453-2292 <br>
+        </address>
+        <div>
+            <p>
+                ©<span id="currentYear"></span>, Raul Garcia, El Salvador<br>
+                <span></span>
+            </p>
+        </div>
     </footer>   
 </body>
 </html>
