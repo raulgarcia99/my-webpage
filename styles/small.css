@@ -98,6 +98,15 @@ header {
 .navigation ul li:hover a {
     color: var(--secondary-color);
 }
+
+.current {
+    text-decoration: underline var(--primary-color);
+    transition: color 0.2 ease;
+}
+
+.current:hover {
+    text-decoration: underline var(--secondary-color);
+}
 /*BODY*/
 
 /*FOOTER*/
