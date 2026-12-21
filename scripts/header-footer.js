@@ -12,7 +12,7 @@ hamButton.addEventListener("click", () => {
 
 const currentYear = document.querySelector("#currentYear");
 const today = new Date();
-currentYear.innerHTML = `${today.getFullYear()}`;
+currentYear.innerHTML = `${today.getFullYear()}, `;
 
 const lastModified = document.querySelector("#lastModified");
 const modification = new Date (document.lastModified);
