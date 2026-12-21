@@ -16,8 +16,18 @@
     font: var(--text-font);
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
 h1, h2, h3, h4, h5, h6 {
-    font: var(--header-font)
+    font: var(--header-font);
+    color: var(--accent1-color);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
 }
 
 h1 {
@@ -114,6 +124,31 @@ header {
     text-decoration: underline var(--secondary-color);
 }
 /*BODY*/
+main {
+    flex: 1;
+}
+
+.hero {
+    position: relative;
+    margin: 0 0 10px 0;
+}
+
+#hero-title {
+    position: absolute;
+    top: 10%;
+    left: 43%;
+}
+
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+section {
+    margin: 0 10px 10px 10px;
+}
 
 /*FOOTER*/
 footer {
@@ -124,8 +159,6 @@ footer {
     flex-direction: column;
     background-color: var(--primary-color);
     color: var(--light-font);
-    position: absolute;
-    bottom: 0;
     width: 100%;
     gap: 5px;
 }
