@@ -172,8 +172,9 @@ section {
 #home-profile {
     position: absolute;
     bottom: 0;
-    left: 26%;
-    width: 50%;
+    left: 29%;
+    width: 45%;
+    height: auto;
 }
 
 .stats-table {
