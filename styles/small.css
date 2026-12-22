@@ -24,9 +24,23 @@
     }
 }
 
+@keyframes shadow {
+    from {
+        box-shadow: none;
+    }
+
+    to {
+        box-shadow: 5px 5px var(--primary-color)
+    }
+}
+
 @media (prefers-reduced-motion: no-preference){
     .stats-table {
         animation: fadeUp 3s ease-out;
+    }
+
+    .action-button {
+        animation: shadow 3s ease-out forwards;
     }
 }
 
@@ -51,6 +65,10 @@ h1, h2, h3, h4, h5, h6 {
 
 h1 {
     font-size: 40px;
+}
+
+p {
+    margin-bottom: 5px;
 }
 
 .highlight {
@@ -175,6 +193,32 @@ section {
     left: 29%;
     width: 45%;
     height: auto;
+}
+
+.description p {
+    text-align: justify;
+}
+
+.action-button {
+    font: var(--text-font);
+    font-size: 20px;
+    background-color: var(--accent3-color);
+    color: var(--accent2-color);
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    height: 45px;
+    margin: 20px 10px;
+    border: solid var(--primary-color) 2px;
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+
+.action-button:hover {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
 }
 
 .stats-table {
