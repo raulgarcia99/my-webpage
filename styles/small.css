@@ -30,6 +30,10 @@
     }
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     font: var(--text-font);
     min-height: 100vh;
@@ -159,10 +163,17 @@ section {
     left: 40%;
 }
 
-.hero img {
+#hero-img {
     display: block;
     width: 100%;
     height: auto;
+}
+
+#home-profile {
+    position: absolute;
+    bottom: 0;
+    left: 26%;
+    width: 50%;
 }
 
 .stats-table {
