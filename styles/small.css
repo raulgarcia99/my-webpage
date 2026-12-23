@@ -208,9 +208,10 @@ section {
     justify-self: center;
     justify-content: center;
     align-items: center;
-    width: 40%;
+    width: 55%;
     height: 45px;
     margin: 20px 10px;
+    padding: 15px;
     border: solid var(--primary-color) 2px;
     cursor: pointer;
     transition: 0.7s ease;
