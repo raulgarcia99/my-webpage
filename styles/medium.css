@@ -1,0 +1,31 @@
+@media screen and (min-width: 768px){
+    /*GENERAL*/
+    h1 {
+        font-size: 70px;
+    }
+
+    h2 {
+        font-size: 45px;
+    }
+
+    body {
+        font-size: 25px;
+    }
+
+    /*HEADER*/
+    .logo {
+        width: 80px;
+    }
+
+    .hamburger {
+        top: 0.2rem;
+        right: 1rem;
+        font-size: 50px;
+    }
+
+    /*BODY*/
+
+    #hero-title {
+        left: 41%;
+    }
+}

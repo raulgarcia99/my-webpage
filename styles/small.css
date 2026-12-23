@@ -88,6 +88,8 @@ header {
     justify-self: center;
     margin: 0;
     padding: 0;
+    width: 60px;
+    height: auto;
 }
 
 .hamburger {
@@ -106,7 +108,7 @@ header {
 }
 
 .hamburger.show::before {
-    content: "\00D7";
+    content: "x";
     color: var(--light-font);
 }
 
@@ -134,7 +136,7 @@ header {
     justify-content: center;
     width: 100%;
     padding: 8px;
-        transition: background-color 0.7s ease;
+    transition: background-color 0.7s ease;
 }
 
 .navigation ul li a {
