@@ -1,5 +1,7 @@
 @media screen and (min-width: 768px){
+    
     /*GENERAL*/
+
     :root {
         --text-font: 400 20px "Lato", serif;
     }
@@ -14,13 +16,17 @@
 
     /*HEADER*/
     .logo {
-        width: 80px;
+        width: 90px;
     }
 
     .hamburger {
-        top: 0.2rem;
+        top: 0.4rem;
         right: 1rem;
         font-size: 50px;
+    }
+
+    .navigation ul li a {
+        font-size: 25px;
     }
 
     /*BODY*/
@@ -36,4 +42,4 @@
     #home-profile {
         width: 35%;
     }
-}
+    }

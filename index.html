@@ -44,24 +44,23 @@
     </header>
     <main class="grid" id="home">
         <section class="hero">
-            <img src="images/hero/hero-small.webp" id="hero-img" alt="Blue mountains landscape, made by Alessio Soggetti at Unsplash.com"
-            srcset="
-            images/hero/hero-small.webp 640w,
-            images/hero/hero-medium.webp 1280w,
-            images/hero/hero-large.webp 1920w">
+            <picture>
+                <source srcset="images/hero/hero-large.webp" media="(min-width: 1024px)">
+                <source srcset="images/hero/hero-medium1.webp" media="(min-width: 768px)">
+                <img src="images/hero/hero-small.webp" id="hero-img" alt="Blue mountains landscape, made by Alessio Soggetti at Unsplash.com">
+            </picture>
             <h1 id="hero-title">Home</h1>
-            <img src="images/profile/profile-small.webp" id="home-profile" alt="Raul Garcia profile picture"
-            srcset="
-            images/profile/profile-small.webp 300w,
-            images/profile/profile-medium.webp 520w
-            images/profile/profile-large.webp 960w">
+            <picture>
+                <source srcset="images/profile/profile-large.webp" media="(min-width: 1024px)">
+                <source srcset="images/profile/profile-medium.webp" media="(min-width: 768px)">
+                <img src="images/profile/profile-small.webp" id="home-profile" alt="Blue mountains landscape, made by Alessio Soggetti at Unsplash.com">
+            </picture>
         </section>
         <section class="description">
             <h2>Raul A. Garcia</h2>
             <p>
                 I am an enthusiastic young man with a passion for programming. I have experience working with several programming languages and have built nice websites. I always do my best on what I do and finish all what I start.
             </p>
-            <button id="aboutButton" class="action-button" aria-label="Go to 'About Me' tab">More about me</button>
         </section>
         <section class="dev-journey">
             <h2>My development journey</h2>
@@ -81,6 +80,8 @@
                     </tr>
                 </tbody>
             </table>
+            <button id="aboutButton" class="action-button" aria-label="Go to 'About Me' tab">More about me</button>
+
         </section>
     </main>
     <footer>

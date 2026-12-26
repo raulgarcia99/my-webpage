@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--accent1-color);
     display: flex;
     justify-content: center;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 h1 {
@@ -191,7 +191,7 @@ section {
 }
 
 #hero-title {
-    font-size: clamp(40px, 12vw, 70px);
+    font-size: clamp(40px, 12vw, 65px);
     width: 90%;
     position: absolute;
     top: 10%;
