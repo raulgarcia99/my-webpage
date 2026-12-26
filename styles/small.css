@@ -127,7 +127,7 @@ header {
     display: block;
 }
 
-.navigation ul {
+.menu {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -135,7 +135,7 @@ header {
     
 }
 
-.navigation ul li {
+.menu li {
     border-bottom: 2px solid var(--primary-color);
     display: flex;
     justify-content: center;
@@ -144,30 +144,31 @@ header {
     transition: background-color 0.7s ease;
 }
 
-.navigation ul li a {
+.menu a {
     text-decoration: none;
     color: var(--primary-color);
     transition: color 0.7s ease;
 }
 
-.navigation ul li:hover {
+.menu li:hover {
     background-color: var(--accent3-color);
+    transition: text-decoration-color 0.7s ease;
 }
 
-.navigation ul li:hover a {
+.menu li:hover a {
     color: var(--secondary-color);
 }
 
 .current {
     text-decoration: underline var(--primary-color);
-    transition: text-decoration-color 0.7s ease;
-    
 }
 
 .current:hover {
     text-decoration: underline var(--secondary-color);
 }
+
 /*BODY*/
+
 main {
     flex: 1;
 }
@@ -218,29 +219,6 @@ section {
     grid-area: description;
 }
 
-.action-button {
-    font: var(--text-font);
-    font-size: 20px;
-    background-color: var(--accent3-color);
-    color: var(--accent2-color);
-    display: flex;
-    justify-self: center;
-    justify-content: center;
-    align-items: center;
-    width: 55%;
-    height: 45px;
-    margin: 20px 10px;
-    padding: 15px;
-    border: solid var(--primary-color) 2px;
-    cursor: pointer;
-    transition: 0.7s ease;
-}
-
-.action-button:hover {
-    background-color: var(--secondary-color);
-    color: var(--accent1-color);
-}
-
 .dev-journey{
     grid-area: journey;
 }
@@ -269,17 +247,45 @@ td {
     border: solid var(--accent1-color) 1px;
 }
 
+.action-button {
+    font: var(--text-font);
+    font-size: 20px;
+    background-color: var(--accent3-color);
+    color: var(--accent2-color);
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    width: 55%;
+    height: 45px;
+    margin: 20px 10px;
+    padding: 15px;
+    border: solid var(--primary-color) 2px;
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+
+.action-button:hover {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+}
+
 /*FOOTER*/
+
 footer {
     margin-top: 10px;
     padding: 10px;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
     background-color: var(--primary-color);
     color: var(--light-font);
     width: 100%;
     gap: 5px;
+    justify-items: center;
+
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "my-info"
+    "social-media"
+    "webpage-data";
 }
 
 address {
@@ -288,13 +294,25 @@ address {
     text-align: center;
 }
 
+.my-info{
+    grid-area: my-info;
+}
+
+.social-media{
+    grid-area: social-media;
+}
+
 .social-media a img {
     width: 50px;
     height: auto;
 }
 
 .webpage-data {
+    grid-area: webpage-data;
     font-size: 12px;
     color: var(--secondary-color);
+}
+
+.webpage-data p {
     text-align: center;
 }
