@@ -68,11 +68,16 @@ h1 {
 }
 
 p {
+    text-align: justify;
     margin-bottom: 5px;
 }
 
 .highlight {
     font-weight: bold;
+}
+
+.grid {
+    display: grid;
 }
 
 /*HEADER*/
@@ -167,20 +172,31 @@ main {
     flex: 1;
 }
 
-
 section {
-    margin: 0 10px 10px 10px;
+    margin: 0 15px 10px 15px;
+}
+
+#home {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "hero"
+    "description"
+    "journey";
 }
 
 .hero {
+    grid-area: hero;
     position: relative;
     margin: 0 0 10px 0;
 }
 
 #hero-title {
+    font-size: clamp(40px, 12vw, 70px);
+    width: 90%;
     position: absolute;
     top: 10%;
-    left: 40%;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 #hero-img {
@@ -192,13 +208,14 @@ section {
 #home-profile {
     position: absolute;
     bottom: 0;
-    left: 29%;
+    left: 50%;
+    transform: translateX(-50%);
     width: 45%;
     height: auto;
 }
 
-.description p {
-    text-align: justify;
+.description {
+    grid-area: description;
 }
 
 .action-button {
@@ -222,6 +239,10 @@ section {
 .action-button:hover {
     background-color: var(--secondary-color);
     color: var(--accent1-color);
+}
+
+.dev-journey{
+    grid-area: journey;
 }
 
 .stats-table {
