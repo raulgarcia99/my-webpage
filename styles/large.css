@@ -1,0 +1,34 @@
+@media screen and (min-width: 1024px) {
+    /*GENERAL*/
+    :root {
+        --text-font: 400 22px "Lato", serif;
+    }
+
+    h1 {
+        font-size: 80px;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    /*HEADER*/
+
+    .logo {
+        width: 100px;
+        justify-self: left;
+        margin-left: 1.5rem
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+    }
+
+    .menu {
+        flex-direction: row;
+    }
+}
