@@ -167,7 +167,7 @@ header {
     text-decoration: underline var(--secondary-color);
 }
 
-/*BODY*/
+/*MAIN*/
 
 main {
     flex: 1;
@@ -192,7 +192,7 @@ section {
 }
 
 #hero-title {
-    font-size: clamp(40px, 12vw, 65px);
+    font-size: clamp(40px, 10vw, 70px);
     width: 90%;
     position: absolute;
     top: 10%;
@@ -215,6 +215,21 @@ section {
     height: auto;
 }
 
+#welcome {
+    position: absolute;
+    right: 5%;
+    bottom: 25%;
+    background-color: var(--accent2-color);
+    padding: 7px;
+    color: var(--accent1-color);
+    font-size: clamp(20px, 4vw, 35px);
+    width: 140px;
+    height: auto;
+    box-shadow: 10px 4px 5px var(--primary-color);
+    text-shadow: 0 0 1px var(--accent1-color);
+    text-align: center;
+}
+
 .description {
     grid-area: description;
 }
@@ -227,6 +242,10 @@ section {
     width: 100%;
     border-collapse: collapse;
     border: solid var(--accent1-color) 1.5px;
+}
+
+.stats-table td {
+    font-weight: bold;
 }
 
 th, td {
@@ -288,21 +307,18 @@ footer {
     "webpage-data";
 }
 
-address {
+.my-info{
+    grid-area: my-info;
     margin-bottom: 10px;
     font-size: 15px;
     text-align: center;
-}
-
-.my-info{
-    grid-area: my-info;
 }
 
 .social-media{
     grid-area: social-media;
 }
 
-.social-media a img {
+.social-media img {
     width: 50px;
     height: auto;
 }

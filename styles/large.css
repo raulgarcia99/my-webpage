@@ -14,10 +14,17 @@
 
     /*HEADER*/
 
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+
     .logo {
         width: 100px;
         justify-self: left;
-        margin-left: 1.5rem
+        margin-left: 2rem;
     }
 
     .hamburger {
@@ -26,9 +33,60 @@
 
     .navigation {
         display: block;
+        background: none;
+        margin-right: 2rem;
     }
 
     .menu {
-        flex-direction: row;
+        flex-direction: row
+    }
+
+    .menu li {
+        padding: 20px;
+        width: auto;
+    }
+
+    .menu a {
+        color: var(--secondary-color);
+        font-size: 23px;
+    }
+
+    .current {
+    text-decoration: underline var(--secondary-color);
+}
+
+    /*MAIN*/
+
+    #hero-title {
+        font-size: clamp(85px, 10vw, 100px);
+    }
+
+    #home-profile {
+        left: 26%;
+    }
+
+    #welcome{
+        right: 12.5%;
+        font-size: clamp(25px, 3vw, 50px);
+        width: 270px;
+        padding: 10px;
+    }
+
+        th, td {
+        font-size: 20px;
+    }
+
+    /*FOOTER*/
+
+    .my-info {
+        font-size: 20px;
+    }
+
+     .social-media img {
+        width: 70px;
+    }
+
+    .webpage-data {
+        font-size: 15px;
     }
 }

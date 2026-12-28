@@ -26,11 +26,11 @@
         font-size: 50px;
     }
 
-    .navigation ul li a {
+    .menu a {
         font-size: 25px;
     }
 
-    /*BODY*/
+    /*MAIN*/
 
     #home {
         grid-template-columns: repeat(2, 1fr);
@@ -40,10 +40,24 @@
         "description journey";
     }
 
+    #hero-title {
+        font-size: clamp(65px, 8vw, 85px);
+    }
+
     #home-profile {
         width: 35%;
     }
 
+    #welcome{
+        right: 10%;
+        font-size: clamp(25px, 3vw, 40px);
+        width: 170px;
+        padding: 10px;
+    }
+
+    th, td {
+        font-size: 18px;
+    }
     /*FOOTER*/
     
     footer {
@@ -56,6 +70,7 @@
         justify-self: left;
         text-align: left;
         padding: 10px 0 0 10px;
+        font-size: 18px;
     }
 
     .social-media {
@@ -64,8 +79,13 @@
         padding-right: 10px;
     }
 
+    .social-media img {
+        width: 60px;
+    }
+
     .webpage-data {
         justify-self: center;
         align-self: end;
+        font-size: 13.5px;
     }
     }
