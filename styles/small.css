@@ -59,8 +59,9 @@ h1, h2, h3, h4, h5, h6 {
     font: var(--header-font);
     color: var(--accent1-color);
     display: flex;
-    justify-content: center;
-    margin-bottom: 15px;
+    justify-self: center;
+    text-align: center;
+    margin: 10px;
 }
 
 h1 {
@@ -78,6 +79,10 @@ p {
 
 .grid {
     display: grid;
+}
+
+.heading {
+    grid-area: heading;
 }
 
 /*HEADER*/
@@ -177,6 +182,26 @@ section {
     margin: 0 15px 10px 15px;
 }
 
+th, td {
+    text-align: center;
+    padding: 5px;
+    font-size: 15px;
+}
+
+th {
+    background-color: var(--accent1-color);
+    color: var(--light-font);
+    border: solid var(--accent2-color) 1px;
+}
+
+td {
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    border: solid var(--accent1-color) 1px;
+}
+
+    /*index.html*/
+
 #home {
     grid-template-columns: 1fr;
     grid-template-areas: 
@@ -198,6 +223,7 @@ section {
     top: 10%;
     left: 50%;
     transform: translateX(-50%);
+    margin: 0;
 }
 
 #hero-img {
@@ -248,24 +274,6 @@ section {
     font-weight: bold;
 }
 
-th, td {
-    text-align: center;
-    padding: 5px;
-    font-size: 15px;
-}
-
-th {
-    background-color: var(--accent1-color);
-    color: var(--light-font);
-    border: solid var(--accent2-color) 1px;
-}
-
-td {
-    background-color: var(--accent2-color);
-    color: var(--accent1-color);
-    border: solid var(--accent1-color) 1px;
-}
-
 .action-button {
     font: var(--text-font);
     font-size: 20px;
@@ -287,6 +295,27 @@ td {
 .action-button:hover {
     background-color: var(--secondary-color);
     color: var(--accent1-color);
+}
+
+    /*about.html*/
+#about {
+    grid-template-columns: 1fr;
+
+    grid-template-areas: 
+    "heading"
+    "me";
+}
+
+.me {
+    grid-area: me;
+}
+
+.square-img {
+    width: 250px;
+    height: auto;
+    border: 2px solid var(--accent1-color);
+    display: flex;
+    justify-self: center;
 }
 
 /*FOOTER*/

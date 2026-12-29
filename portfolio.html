@@ -9,8 +9,7 @@
     <link rel="icon" href="images/logo/favicon.ico">
 
     <meta property="og:title" content="Raul Garcia | Home">
-    <meta property="og:description" content="I am Raul Garcia and this is my portfolio website, where you can find all what you need to know about me. Discover what I am capable of and hire me for your projects."">
-
+    <meta property="og:description" content="I am Raul Garcia and this is my portfolio website, where you can find all what you need to know about me. Discover what I am capable of and hire me for your projects.">
     <meta property="og:image" content="https://raulgarcia99.github.io/my-webpage/images/logo/rg-logo-dark.webp">
     <meta property="og:url" content="https://raulgarcia99.github.io/my-webpage/">
     <meta property="og:type" content="website">
@@ -25,40 +24,38 @@
     <link rel="stylesheet" href="styles/large.css">
 
     <script src="scripts/header-footer.js" defer></script>
+    <script src="scripts/index.js" defer></script>
 </head>
 <body>
     <header>
         <a href="index.html">
-            <img src="images/logo/rg-logo-light.webp" class="logo" alt="Raul Garcia logo" width="60px" height="auto">
+            <img src="images/logo/rg-logo-light.webp" class="logo" alt="Raul Garcia logo">
         </a>
         <button id="hamButton" class="hamburger" aria-label="More options"></button>
         <nav id="navBar" class="navigation">
-            <ul>
+            <ul class="menu">
                 <li class="current"><a href="./index.html">Home</a></li>
-                <li><a href="./about-me.html">About Me</a></li>
+                <li><a href="./about.html">About Me</a></li>
                 <li><a href="./work.html">Work</a></li>
                 <li><a href="./portfolio.html">Portfolio</a></li>
             </ul>
         </nav>
     </header>
-    <main>
-        <section>
-            
-        </section>
-        <section>
-        </section>
-        <section>
-        </section>
+    <main class="grid" id="portfolio">
+        
+        
     </main>
-    <footer>
-        <address>
+    <footer class="grid">
+        <address class="my-info">
             <span class="highlight">Raul Garcia</span><br>
             La Libertad, El Salvador <br>
             raalgasa777@gmail.com <br>
             (+503) 6453-2292 <br>
         </address>
         <div class="social-media">
-            <a href="https://www.linkedin.com/in/raalgasa" target="_blank">
+            <a href="https://github.com/raulgarcia99" target="_blank">
+                <img src="images/social-media/github-logo.svg" alt="GitHub logo">
+            </a><a href="https://www.linkedin.com/in/raalgasa" target="_blank">
                 <img src="images/social-media/linkedin-logo.svg" alt="LinkedIn logo">
             </a><a href="https://wa.me/50364532292" target="_blank">
                 <img src="images/social-media/whatsapp-logo.svg" alt="WhatsApp logo">
@@ -66,8 +63,8 @@
                 <img src="images/social-media/facebook-logo.svg" alt="Facebook logo">
             </a>
         </div>
-        <div>
-            <p class="webpage-data">
+        <div class="webpage-data">
+            <p>
                 ©<span id="currentYear"></span><span class="author-info">Raul Garcia, El Salvador</span><br>
                 <span id="lastModified"></span>
             </p>
