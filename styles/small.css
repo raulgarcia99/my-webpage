@@ -60,11 +60,23 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--accent1-color);
     display: flex;
     justify-content: center;
+    text-align: center;
     margin: 10px;
 }
 
 h1 {
     font-size: 40px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+h4 {
+    font-size: 21px;
+    text-align: left;
+    justify-content: left;
+    margin: 15px 0 0;
 }
 
 p {
@@ -199,6 +211,29 @@ td {
     border: solid var(--accent1-color) 1px;
 }
 
+.cta {
+    font: var(--text-font);
+    font-size: 20px;
+    background-color: var(--accent3-color);
+    color: var(--accent2-color);
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: auto;
+    margin: 20px 10px;
+    padding: 15px;
+    border: solid var(--primary-color) 2px;
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+
+.cta:hover {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+}
+
     /*index.html*/
 
 #home {
@@ -273,36 +308,16 @@ td {
     font-weight: bold;
 }
 
-.action-button {
-    font: var(--text-font);
-    font-size: 20px;
-    background-color: var(--accent3-color);
-    color: var(--accent2-color);
-    display: flex;
-    justify-self: center;
-    justify-content: center;
-    align-items: center;
-    width: 50%;
-    height: auto;
-    margin: 20px 10px;
-    padding: 15px;
-    border: solid var(--primary-color) 2px;
-    cursor: pointer;
-    transition: 0.7s ease;
-}
-
-.action-button:hover {
-    background-color: var(--secondary-color);
-    color: var(--accent1-color);
-}
-
     /*about.html*/
+
 #about {
     grid-template-columns: 1fr;
 
     grid-template-areas: 
     "heading"
-    "me";
+    "me"
+    "education"
+    "work";
 }
 
 .me {
@@ -315,6 +330,38 @@ td {
     border: 2px solid var(--accent1-color);
     display: flex;
     justify-self: center;
+}
+
+.education {
+    grid-area: education;
+}
+.subtitle {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.decorative {
+    width: 300px;
+    height: auto;
+    display: flex;
+    justify-self: center;
+    margin: 15px;
+}
+
+.relative {
+    position: relative;
+}
+
+.work {
+    grid-area: work;
+}
+
+#workButton {
+    position: absolute;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+
 }
 
 /*FOOTER*/
