@@ -73,7 +73,7 @@ h3 {
 }
 
 h4 {
-    font-size: 21px;
+    font-size: 22px;
     text-align: left;
     justify-content: left;
     margin: 15px 0 0;
@@ -220,10 +220,10 @@ td {
     justify-self: center;
     justify-content: center;
     align-items: center;
-    width: 50%;
+    width: auto;
     height: auto;
     margin: 20px 10px;
-    padding: 15px;
+    padding: 20px 30px;
     border: solid var(--primary-color) 2px;
     cursor: pointer;
     transition: 0.7s ease;
@@ -330,6 +330,7 @@ td {
     border: 2px solid var(--accent1-color);
     display: flex;
     justify-self: center;
+    box-shadow: 0 0 7px var(--accent2-color);
 }
 
 .education {
@@ -341,27 +342,15 @@ td {
 }
 
 .decorative {
-    width: 300px;
+    width: 350px;
     height: auto;
     display: flex;
     justify-self: center;
     margin: 15px;
 }
 
-.relative {
-    position: relative;
-}
-
 .work {
     grid-area: work;
-}
-
-#workButton {
-    position: absolute;
-    left: 50%;
-    top: 40%;
-    transform: translate(-50%, -50%);
-
 }
 
 /*FOOTER*/
